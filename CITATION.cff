@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Comparative Analysis of Supervised Machine Learning Algorithms for Iris Species Classification"
+authors:
+  - family-names: Sayed
+    given-names: Md. Abu
+    affiliation: "Department of CSE, European University of Bangladesh"
+license: MIT
